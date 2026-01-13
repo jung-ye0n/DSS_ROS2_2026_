@@ -1,1 +1,0 @@
-/home/tukorea/ros2_ws/build/dss_ros2_bridge/rosidl_typesupport_fastrtps_c/dss_ros2_bridge/msg/detail/dss_control__rosidl_typesupport_fastrtps_c.h
